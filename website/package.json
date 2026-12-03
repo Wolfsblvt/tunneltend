@@ -20,13 +20,13 @@
     "brand:check": "node ../tools/brand-bundle/scripts/validate-brand-bundle.mjs ../brand/bundle/tunneltend && node ../tools/brand-bundle/scripts/validate-brand-bundle.mjs vendor/brand/works"
   },
   "dependencies": {
-    "@astrojs/sitemap": "3.7.4",
-    "@astrojs/starlight": "0.42.6",
-    "@iconify-json/lucide": "1.2.146",
-    "@iconify-json/simple-icons": "1.2.100",
-    "@wolfsblvt/icons": "0.3.0",
-    "astro": "7.4.1",
-    "sharp": "0.35.5",
+    "@astrojs/sitemap": "3.7.6",
+    "@astrojs/starlight": "0.43.2",
+    "@iconify-json/lucide": "1.2.161",
+    "@iconify-json/simple-icons": "1.2.104",
+    "@wolfsblvt/icons": "0.5.0",
+    "astro": "7.4.13",
+    "sharp": "0.35.6",
     "yaml": "2.9.1"
   },
   "overrides": {
@@ -35,8 +35,8 @@
     }
   },
   "devDependencies": {
-    "@astrojs/check": "0.9.11",
-    "typescript": "6.0.3",
-    "wrangler": "4.151.2"
+    "@astrojs/check": "0.9.12",
+    "typescript": "7.0.2",
+    "wrangler": "4.169.1"
   }
 }
